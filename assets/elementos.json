@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "titulo": "Elemento uno",
+        "descripcion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        "urlImagen": "https://picsum.photos/id/1/200",
+        "precio": 29.99,
+        "mostrarTodo": false
+    },
+    {
+        "id": 2,
+        "titulo": "Elemento dos",
+        "descripcion": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+        "urlImagen": "https://picsum.photos/id/2/200",
+        "precio": 49.99,
+        "mostrarTodo": false
+    },
+    {
+        "id": 3,
+        "titulo": "Elemento tres",
+        "descripcion": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
+        "urlImagen": "https://picsum.photos/id/3/200",
+        "precio": 19.99,
+        "mostrarTodo": false
+    },
+    {
+        "id": 4,
+        "titulo": "Elemento cuatro",
+        "descripcion": "Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+        "urlImagen": "https://picsum.photos/id/4/200",
+        "precio": 99.99,
+        "mostrarTodo": false
+    },
+    {
+        "id": 5,
+        "titulo": "Elemento cinco",
+        "descripcion": "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium totam rem aperiam.",
+        "urlImagen": "https://picsum.photos/id/5/200",
+        "precio": 14.99,
+        "mostrarTodo": false
+    }
+]
